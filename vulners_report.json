@@ -1,0 +1,15 @@
+{
+  "issues": [
+    {
+      "package": "openssh-server 1:9.6p1-3ubuntu13.20 amd64",
+      "version": "1:9.6p1-3ubuntu13.20",
+      "applicableAdvisories": []
+    }
+  ],
+  "errors": {},
+  "totalPackages": 1,
+  "appliedOptions": [
+    "cvelistMetrics"
+  ],
+  "warnings": []
+}

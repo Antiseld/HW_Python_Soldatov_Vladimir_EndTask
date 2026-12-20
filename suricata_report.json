@@ -1,0 +1,439 @@
+{
+  "generated_at_utc": "2026-12-20T21:56:29.952772+00:00",
+  "input_file": "C:\\Users\\User\\PycharmProjects\\PythonProject3\\SuricataLogs\\fast.log",
+  "summary": {
+    "alert_count": 23,
+    "unparsed_nonempty_lines": 0,
+    "first_alert_timestamp": "12/19/2026-20:07:13.615451",
+    "last_alert_timestamp": "12/20/2026-21:14:55.355434",
+    "by_priority": {
+      "3": 23
+    },
+    "top_signatures": [
+      {
+        "signature": "1:2013504:6",
+        "count": 16
+      },
+      {
+        "signature": "1:2031231:4",
+        "count": 3
+      },
+      {
+        "signature": "1:1000001:1",
+        "count": 2
+      },
+      {
+        "signature": "1:1000002:1",
+        "count": 2
+      }
+    ],
+    "top_sources": [
+      {
+        "address": "10.0.2.15:40318",
+        "count": 3
+      },
+      {
+        "address": "89.149.222.99:80",
+        "count": 2
+      },
+      {
+        "address": "10.0.2.15:60584",
+        "count": 1
+      },
+      {
+        "address": "10.0.2.15:58908",
+        "count": 1
+      },
+      {
+        "address": "52.48.54.225:443",
+        "count": 1
+      },
+      {
+        "address": "54.74.229.142:443",
+        "count": 1
+      },
+      {
+        "address": "34.254.40.61:443",
+        "count": 1
+      },
+      {
+        "address": "10.0.2.15:48396",
+        "count": 1
+      },
+      {
+        "address": "10.0.2.15:51860",
+        "count": 1
+      },
+      {
+        "address": "10.0.2.15:56522",
+        "count": 1
+      }
+    ],
+    "top_destinations": [
+      {
+        "address": "185.125.190.82:80",
+        "count": 4
+      },
+      {
+        "address": "185.125.190.81:80",
+        "count": 3
+      },
+      {
+        "address": "185.125.190.83:80",
+        "count": 2
+      },
+      {
+        "address": "91.189.91.81:80",
+        "count": 2
+      },
+      {
+        "address": "91.189.91.82:80",
+        "count": 2
+      },
+      {
+        "address": "91.189.92.22:80",
+        "count": 2
+      },
+      {
+        "address": "104.20.23.154:80",
+        "count": 1
+      },
+      {
+        "address": "172.66.147.243:80",
+        "count": 1
+      },
+      {
+        "address": "10.0.2.15:33870",
+        "count": 1
+      },
+      {
+        "address": "10.0.2.15:59792",
+        "count": 1
+      }
+    ]
+  },
+  "alerts": [
+    {
+      "timestamp": "12/19/2026-20:07:13.615451",
+      "signature": {
+        "gid": 1,
+        "sid": 1000001,
+        "rev": 1
+      },
+      "message": "LOCAL TEST HTTP alert",
+      "classification": "(null)",
+      "priority": 3,
+      "protocol": "TCP",
+      "source": "10.0.2.15:60584",
+      "destination": "104.20.23.154:80"
+    },
+    {
+      "timestamp": "12/19/2026-20:08:37.487477",
+      "signature": {
+        "gid": 1,
+        "sid": 1000001,
+        "rev": 1
+      },
+      "message": "LOCAL TEST HTTP alert",
+      "classification": "(null)",
+      "priority": 3,
+      "protocol": "TCP",
+      "source": "10.0.2.15:58908",
+      "destination": "172.66.147.243:80"
+    },
+    {
+      "timestamp": "12/19/2026-20:09:35.298779",
+      "signature": {
+        "gid": 1,
+        "sid": 2031231,
+        "rev": 4
+      },
+      "message": "ET INFO Observed ZeroSSL SSL/TLS Certificate",
+      "classification": "Misc activity",
+      "priority": 3,
+      "protocol": "TCP",
+      "source": "52.48.54.225:443",
+      "destination": "10.0.2.15:33870"
+    },
+    {
+      "timestamp": "12/19/2026-20:09:35.360123",
+      "signature": {
+        "gid": 1,
+        "sid": 2031231,
+        "rev": 4
+      },
+      "message": "ET INFO Observed ZeroSSL SSL/TLS Certificate",
+      "classification": "Misc activity",
+      "priority": 3,
+      "protocol": "TCP",
+      "source": "54.74.229.142:443",
+      "destination": "10.0.2.15:59792"
+    },
+    {
+      "timestamp": "12/19/2026-20:10:44.756665",
+      "signature": {
+        "gid": 1,
+        "sid": 2031231,
+        "rev": 4
+      },
+      "message": "ET INFO Observed ZeroSSL SSL/TLS Certificate",
+      "classification": "Misc activity",
+      "priority": 3,
+      "protocol": "TCP",
+      "source": "34.254.40.61:443",
+      "destination": "10.0.2.15:42662"
+    },
+    {
+      "timestamp": "12/19/2026-20:26:08.478097",
+      "signature": {
+        "gid": 1,
+        "sid": 1000002,
+        "rev": 1
+      },
+      "message": "LOCAL EICAR test",
+      "classification": "(null)",
+      "priority": 3,
+      "protocol": "TCP",
+      "source": "89.149.222.99:80",
+      "destination": "10.0.2.15:34804"
+    },
+    {
+      "timestamp": "12/19/2026-20:26:32.958174",
+      "signature": {
+        "gid": 1,
+        "sid": 1000002,
+        "rev": 1
+      },
+      "message": "LOCAL EICAR test",
+      "classification": "(null)",
+      "priority": 3,
+      "protocol": "TCP",
+      "source": "89.149.222.99:80",
+      "destination": "10.0.2.15:45156"
+    },
+    {
+      "timestamp": "12/19/2026-21:36:51.055983",
+      "signature": {
+        "gid": 1,
+        "sid": 2013504,
+        "rev": 6
+      },
+      "message": "ET INFO GNU/Linux APT User-Agent Outbound likely related to package management",
+      "classification": "Not Suspicious Traffic",
+      "priority": 3,
+      "protocol": "TCP",
+      "source": "10.0.2.15:48396",
+      "destination": "185.125.190.81:80"
+    },
+    {
+      "timestamp": "12/19/2026-23:36:49.605440",
+      "signature": {
+        "gid": 1,
+        "sid": 2013504,
+        "rev": 6
+      },
+      "message": "ET INFO GNU/Linux APT User-Agent Outbound likely related to package management",
+      "classification": "Not Suspicious Traffic",
+      "priority": 3,
+      "protocol": "TCP",
+      "source": "10.0.2.15:51860",
+      "destination": "185.125.190.83:80"
+    },
+    {
+      "timestamp": "12/19/2026-23:37:49.439977",
+      "signature": {
+        "gid": 1,
+        "sid": 2013504,
+        "rev": 6
+      },
+      "message": "ET INFO GNU/Linux APT User-Agent Outbound likely related to package management",
+      "classification": "Not Suspicious Traffic",
+      "priority": 3,
+      "protocol": "TCP",
+      "source": "10.0.2.15:56522",
+      "destination": "91.189.91.81:80"
+    },
+    {
+      "timestamp": "12/20/2026-01:37:49.543875",
+      "signature": {
+        "gid": 1,
+        "sid": 2013504,
+        "rev": 6
+      },
+      "message": "ET INFO GNU/Linux APT User-Agent Outbound likely related to package management",
+      "classification": "Not Suspicious Traffic",
+      "priority": 3,
+      "protocol": "TCP",
+      "source": "10.0.2.15:52404",
+      "destination": "185.125.190.81:80"
+    },
+    {
+      "timestamp": "12/20/2026-01:38:49.508193",
+      "signature": {
+        "gid": 1,
+        "sid": 2013504,
+        "rev": 6
+      },
+      "message": "ET INFO GNU/Linux APT User-Agent Outbound likely related to package management",
+      "classification": "Not Suspicious Traffic",
+      "priority": 3,
+      "protocol": "TCP",
+      "source": "10.0.2.15:53644",
+      "destination": "91.189.91.82:80"
+    },
+    {
+      "timestamp": "12/20/2026-03:37:49.565803",
+      "signature": {
+        "gid": 1,
+        "sid": 2013504,
+        "rev": 6
+      },
+      "message": "ET INFO GNU/Linux APT User-Agent Outbound likely related to package management",
+      "classification": "Not Suspicious Traffic",
+      "priority": 3,
+      "protocol": "TCP",
+      "source": "10.0.2.15:45396",
+      "destination": "185.125.190.83:80"
+    },
+    {
+      "timestamp": "12/20/2026-03:38:49.391422",
+      "signature": {
+        "gid": 1,
+        "sid": 2013504,
+        "rev": 6
+      },
+      "message": "ET INFO GNU/Linux APT User-Agent Outbound likely related to package management",
+      "classification": "Not Suspicious Traffic",
+      "priority": 3,
+      "protocol": "TCP",
+      "source": "10.0.2.15:42136",
+      "destination": "91.189.92.22:80"
+    },
+    {
+      "timestamp": "12/20/2026-13:03:11.505178",
+      "signature": {
+        "gid": 1,
+        "sid": 2013504,
+        "rev": 6
+      },
+      "message": "ET INFO GNU/Linux APT User-Agent Outbound likely related to package management",
+      "classification": "Not Suspicious Traffic",
+      "priority": 3,
+      "protocol": "TCP",
+      "source": "10.0.2.15:55488",
+      "destination": "91.189.91.82:80"
+    },
+    {
+      "timestamp": "12/20/2026-13:04:12.714426",
+      "signature": {
+        "gid": 1,
+        "sid": 2013504,
+        "rev": 6
+      },
+      "message": "ET INFO GNU/Linux APT User-Agent Outbound likely related to package management",
+      "classification": "Not Suspicious Traffic",
+      "priority": 3,
+      "protocol": "TCP",
+      "source": "10.0.2.15:39042",
+      "destination": "185.125.190.81:80"
+    },
+    {
+      "timestamp": "12/20/2026-13:05:12.497969",
+      "signature": {
+        "gid": 1,
+        "sid": 2013504,
+        "rev": 6
+      },
+      "message": "ET INFO GNU/Linux APT User-Agent Outbound likely related to package management",
+      "classification": "Not Suspicious Traffic",
+      "priority": 3,
+      "protocol": "TCP",
+      "source": "10.0.2.15:39528",
+      "destination": "91.189.91.81:80"
+    },
+    {
+      "timestamp": "12/20/2026-13:10:19.840071",
+      "signature": {
+        "gid": 1,
+        "sid": 2013504,
+        "rev": 6
+      },
+      "message": "ET INFO GNU/Linux APT User-Agent Outbound likely related to package management",
+      "classification": "Not Suspicious Traffic",
+      "priority": 3,
+      "protocol": "TCP",
+      "source": "10.0.2.15:59540",
+      "destination": "185.125.190.82:80"
+    },
+    {
+      "timestamp": "12/20/2026-13:11:14.999917",
+      "signature": {
+        "gid": 1,
+        "sid": 2013504,
+        "rev": 6
+      },
+      "message": "ET INFO GNU/Linux APT User-Agent Outbound likely related to package management",
+      "classification": "Not Suspicious Traffic",
+      "priority": 3,
+      "protocol": "TCP",
+      "source": "10.0.2.15:47046",
+      "destination": "91.189.92.22:80"
+    },
+    {
+      "timestamp": "12/20/2026-13:44:55.806428",
+      "signature": {
+        "gid": 1,
+        "sid": 2013504,
+        "rev": 6
+      },
+      "message": "ET INFO GNU/Linux APT User-Agent Outbound likely related to package management",
+      "classification": "Not Suspicious Traffic",
+      "priority": 3,
+      "protocol": "TCP",
+      "source": "10.0.2.15:47014",
+      "destination": "91.189.92.23:80"
+    },
+    {
+      "timestamp": "12/20/2026-21:14:54.445214",
+      "signature": {
+        "gid": 1,
+        "sid": 2013504,
+        "rev": 6
+      },
+      "message": "ET INFO GNU/Linux APT User-Agent Outbound likely related to package management",
+      "classification": "Not Suspicious Traffic",
+      "priority": 3,
+      "protocol": "TCP",
+      "source": "10.0.2.15:40318",
+      "destination": "185.125.190.82:80"
+    },
+    {
+      "timestamp": "12/20/2026-21:14:55.256001",
+      "signature": {
+        "gid": 1,
+        "sid": 2013504,
+        "rev": 6
+      },
+      "message": "ET INFO GNU/Linux APT User-Agent Outbound likely related to package management",
+      "classification": "Not Suspicious Traffic",
+      "priority": 3,
+      "protocol": "TCP",
+      "source": "10.0.2.15:40318",
+      "destination": "185.125.190.82:80"
+    },
+    {
+      "timestamp": "12/20/2026-21:14:55.355434",
+      "signature": {
+        "gid": 1,
+        "sid": 2013504,
+        "rev": 6
+      },
+      "message": "ET INFO GNU/Linux APT User-Agent Outbound likely related to package management",
+      "classification": "Not Suspicious Traffic",
+      "priority": 3,
+      "protocol": "TCP",
+      "source": "10.0.2.15:40318",
+      "destination": "185.125.190.82:80"
+    }
+  ]
+}
