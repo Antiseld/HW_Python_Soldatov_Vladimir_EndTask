@@ -93,6 +93,8 @@ class MyVirusTotal:
         if not path.is_file():
             raise FileNotFoundError(f"Файл не найден: {path}")
 
+
+
         digest = hashlib.sha256()
         with path.open("rb") as file_handle:
             for chunk in iter(lambda: file_handle.read(1024 * 1024), b""):
@@ -160,7 +162,8 @@ class MyVirusTotal:
         if object_kind.lower() == "file":
             path = Path(value)
             object_info["file_name"] = path.name
-            object_info["sha256"] = vt_object.get("id")
+            if vt_object is not None:
+                object_info["sha256"] = vt_object.get("id")
             if path.is_file():
                 object_info["size_bytes"] = path.stat().st_size
         else:
@@ -248,4 +251,26 @@ class MyVirusTotal:
             "dangerous": dangerous,
             "status": status,
             "message": message,
+        }
+def make_report(vt, kind, value, check):
+    try:
+        vt_object = check()
+        return vt.create_report(kind, value, vt_object)
+    except VirusTotalNotFound as error:
+        summary = {
+            "status": "no_report",
+            "message": "Объект не найден в базе VirusTotal.",
+        }
+    except FileNotFoundError as error:
+        summary = {
+            "status": "no_report",
+            "message": "Файл не найден на диске.",
+        }
+
+        return {
+            "checked_at_utc": datetime.now(timezone.utc).isoformat(),
+            "object": {"kind": kind, "value": str(value)},
+            "detection_summary": summary,
+            "alert": {"dangerous": False, "message": None},
+            "virustotal": {"found": False, "message": str(error)},
         }

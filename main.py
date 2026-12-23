@@ -1,42 +1,24 @@
 import json
-from datetime import datetime, timezone
 from pathlib import Path
+
+from my_virustotal import MyVirusTotal, make_report
 from my_vulners import VulnersChecker
-from my_virustotal import MyVirusTotal, VirusTotalNotFound
 from suricata_log_report import build_report as build_suricata_report
 from visualize_reports import create_visualization
 from visualize_suricata_report import SuricataReportVisualizer
-
 
 vt = MyVirusTotal()
 
 ip = "8.8.8.8"
 domain = "example.com"
-file_path = Path(r"C:\Users\User\Downloads\eicar.7z")
+file_path = Path(r"C:\Users\User\Downloads\1eicar.7z")
 
-
-def make_report(kind, value, check):
-    try:
-        vt_object = check()
-        return vt.create_report(kind, value, vt_object)
-    except VirusTotalNotFound as error:
-        summary = {
-            "status": "no_report",
-            "message": "Объект не найден в базе VirusTotal.",
-        }
-        return {
-            "checked_at_utc": datetime.now(timezone.utc).isoformat(),
-            "object": {"kind": kind, "value": str(value)},
-            "detection_summary": summary,
-            "alert": {"dangerous": False, "message": None},
-            "virustotal": {"found": False, "message": str(error)},
-        }
 
 
 reports = {
-    "ip": make_report("ip", ip, lambda: vt.check_ip(ip)),
-    "domain": make_report("domain", domain, lambda: vt.check_domain(domain)),
-    "file": make_report("file", file_path, lambda: vt.check_file(file_path)),
+    "ip": make_report(vt,"ip", ip, lambda: vt.check_ip(ip)),
+    "domain": make_report(vt,"domain", domain, lambda: vt.check_domain(domain)),
+    "file": make_report(vt, "file", file_path, lambda: vt.check_file(file_path)),
 }
 
 for report_name, report in reports.items():
@@ -55,7 +37,7 @@ for report_name, report in reports.items():
         f"harmless={summary['harmless']}, "
         f"undetected={summary['undetected']}, "
         f"всего движков={summary['total_engines']}, "
-        f"ошибки={summary['timeout'] + summary['failure'] + summary['type_unsupported']}"
+        f"ошибки={str(summary['timeout']) + str(summary['failure']) + str(summary['type_unsupported'])}"
     )
     print(summary["message"])
     if report["alert"]["dangerous"]:
